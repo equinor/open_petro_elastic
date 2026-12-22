@@ -117,3 +117,7 @@ max-args = 12
 [tool.uv]
 fork-strategy = "requires-python"
 exclude-newer = "7 days"
+
+[tool.uv.exclude-newer-package]
+# Needed for docutils 0.23 (CVE-2026-144963). Remove from 2026-12-24.
+sphinx-rtd-theme = false
